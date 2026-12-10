@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block Party Fund — Field Report Nº 01 · Utopias</title>
+<meta name="description" content="In fall 2026, Utopias gave nine Angelenos $150 each to throw a party for their neighbors. A field report on what they made, written with the hosts.">
+<meta property="og:title" content="Block Party Fund — Field Report Nº 01">
+<meta property="og:description" content="Nine Angelenos, $150 each, one party for the people next door. A field report from Utopias.">
+<!-- TODO before launch: og:image (1200×630) and the live URL -->
+<link rel="icon" href="favicon.png?v=1">
+<!-- Motion gate: adds .motion to <html> unless the visitor prefers reduced motion
+     or switched motion off on this site. A 4-second failsafe removes it if main.js never runs. -->
+<script>
+(function(){var d=document.documentElement,saved=null;
+try{saved=localStorage.getItem('bpf-motion')}catch(e){}
+var osReduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(saved==='full'||(saved!=='reduce'&&!osReduce)){d.classList.add('motion');
+window.__motionFailsafe=setTimeout(function(){d.classList.remove('motion')},4000)}
+try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('bpf-lang');if(l==='es'){d.lang='es'}}catch(e){}
+})();
+</script>
+<link rel="preload" href="fonts/archivo-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="ui.skip">Skip to the report</a>
+
+<!-- ============ MASTHEAD ============
+     A thin-ruled "bureaucratic" box with micro-details spread across the width.
+     Text lives in translations.js under mast.* -->
+<header class="masthead" id="top">
+  <div class="mast-box">
+    <a class="mast-logo" href="#top"><img src="Images/brand/block-party-fund-logo.svg" width="354" height="117" alt="Block Party Fund, home"></a>
+    <p class="mast-cell"><span class="mono-k" data-i18n="mast.reportK">Document</span><span data-i18n="mast.report">Field report Nº 01</span></p>
+    <p class="mast-cell"><span class="mono-k" data-i18n="mast.cohortK">Period</span><span data-i18n="mast.cohort">Cohort 1 · Oct–Nov 2026</span></p>
+    <p class="mast-cell"><span class="mono-k" data-i18n="mast.cityK">Site</span><span data-i18n="mast.city">Los Angeles, California</span></p>
+    <p class="mast-cell"><span class="mono-k" data-i18n="mast.byK">Issued by</span><span>Utopias</span></p>
+    <div class="mast-controls">
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang="es" lang="es" aria-pressed="false">ES</button>
+      </div>
+      <button type="button" class="motion-switch" role="switch" aria-checked="false"><span class="sw" aria-hidden="true"></span><span data-i18n="ui.reduceMotion">Reduce motion</span></button>
+    </div>
+  </div>
+  <nav class="chapters" aria-label="Chapters">
+    <ol>
+      <li><a href="#question"><span class="n">01</span> <span data-i18n="nav.q">The question</span></a></li>
+      <li><a href="#method"><span class="n">02</span> <span data-i18n="nav.m">How it worked</span></a></li>
+      <li><a href="#campaign"><span class="n">03</span> <span data-i18n="nav.c">The campaign</span></a></li>
+      <li><a href="#parties"><span class="n">04</span> <span data-i18n="nav.p">The parties</span></a></li>
+      <li><a href="#lessons"><span class="n">05</span> <span data-i18n="nav.l">What hosts taught us</span></a></li>
+      <li><a href="#next"><span class="n">06</span> <span data-i18n="nav.n">What's next</span></a></li>
+      <li><a href="#get-involved" class="nav-cta"><span data-i18n="nav.cta">Get involved</span> →</a></li>
+    </ol>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============
+     Oversized title (sans + serif) inside a scattered "specimen collection" of party-favor cutouts.
+     The cutouts are decorative (aria-hidden). Positions live in style.css under .hero-objects -->
+<section class="hero" aria-labelledby="title">
+  <div class="hero-top">
+    <p class="kicker" data-i18n="hero.kicker">A field report on an experiment in neighboring</p>
+    <h1 id="title" class="split"><span class="h1-sans">Block Party</span> <span class="h1-serif">Fund</span></h1>
+    <div class="hero-objects" aria-hidden="true">
+      <img class="hobj o1" src="Images/objects/pinata.webp" width="270" height="402" alt="" decoding="async"><img class="hobj o2" src="Images/objects/maracas.webp" width="582" height="640" alt="" decoding="async"><img class="hobj o3" src="Images/objects/pizza.webp" width="640" height="419" alt="" decoding="async"><img class="hobj o4" src="Images/objects/balloon.webp" width="175" height="244" alt="" decoding="async"><img class="hobj o5" src="Images/objects/chair.webp" width="225" height="336" alt="" decoding="async"><img class="hobj o6" src="Images/objects/streamers.webp" width="329" height="264" alt="" decoding="async"><img class="hobj o7" src="Images/objects/cups.webp" width="84" height="361" alt="" decoding="async"><img class="hobj o8" src="Images/objects/speaker.webp" width="362" height="640" alt="" decoding="async"><img class="hobj o9" src="Images/objects/redstool.webp" width="487" height="640" alt="" decoding="async"><img class="hobj o10" src="Images/objects/donut.webp" width="142" height="145" alt="" decoding="async">
+    </div>
+  </div>
+  <div class="hero-foot">
+    <p class="lede" data-i18n-html="hero.lede">In the fall of 2026, Utopias gave nine Angelenos <strong>$150 each</strong> to throw a party for the people next door. This report is what they made — written with them, in their own words.</p>
+    <div class="crooked">
+      <img class="crooked-draw" src="Images/drawings/drawing-1.svg" width="120" height="190" alt="">
+      <p class="mono-k" data-i18n="hero.byK">Field notes by</p>
+      <p class="authors">Atom, Beatrice, Erin, Jonathon, Lidia, Marina, Pedro, Yajaira <span data-i18n="ui.and">&amp;</span> Zac</p>
+      <p class="mono-k" data-i18n="hero.edK">Edited by</p>
+      <p class="authors">Esteban Arellano, Utopias</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BY THE NUMBERS ============
+     Diagram box with stretched arrows. Numbers marked [confirm] need Esteban's sign-off. -->
+<section class="numbers" aria-labelledby="numbers-h">
+  <div class="diagram">
+    <svg class="arrow" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path d="M38 0h44v34h38L60 70 0 34h38z"/></svg>
+    <h2 id="numbers-h" class="diagram-title" data-i18n="num.title">By the numbers</h2>
+    <dl class="stats">
+      <div><dt data-i18n="num.grantK">Grant per host</dt><dd>$150</dd></div>
+      <div><dt data-i18n="num.hostsK">First-time hosts</dt><dd>9 <span class="confirm" data-i18n="ui.confirm">confirm</span></dd></div>
+      <div><dt data-i18n="num.partiesK">Parties, Oct 23 – Nov 6</dt><dd>9</dd></div>
+      <div><dt data-i18n="num.guestsK">Neighbors who came</dt><dd>[##] <span class="confirm" data-i18n="ui.tbd">to come</span></dd></div>
+      <div><dt data-i18n="num.applyK">To apply</dt><dd data-i18n="num.apply">5 min</dd></div>
+      <div><dt data-i18n="num.expK">Experience required</dt><dd>0</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============ 01 · THE QUESTION ============
+     Reading column (about 60% wide) with lab notes in the margin.
+     Paragraphs 1–3 come from the one-pager and the original site. -->
+<section class="chapter" id="question" aria-labelledby="ch1-h">
+  <header class="ch-head">
+    <p class="ch-num" aria-hidden="true">01</p>
+    <h2 id="ch1-h" class="split" data-i18n="ch1.h">Do you know your neighbor?</h2>
+  </header>
+  <div class="ch-grid">
+    <div class="col-text">
+      <p data-i18n="ch1.p1">Most Angelenos can't name the people who live closest to them — a challenge that's exacerbated by rapidly changing neighborhoods. The Block Party Fund was a simple experiment in building more connected neighborhoods: we empowered Angelenos across the city to be the leaders of their block, giving them $150 to throw a party for their neighbors.</p>
+      <p data-i18n="ch1.p2">Social connection is the secret infrastructure our neighborhoods are missing most. In neighborhoods reshaped by capital and turnover, where newcomers and long-rooted residents can live as strangers, a party is a small, disarming way to cross the distance.</p>
+      <p class="pull" data-i18n="ch1.pull">The bet is simple: fun is the cheapest, fastest foundation for trust — and trust is what makes a place somewhere people want to stay.</p>
+      <p data-i18n="ch1.p3">In a moment of transition and turmoil for our city, a party might be one of the most useful tools we have for knowing the people next door. All it takes is one simple hello.</p>
+    </div>
+    <aside class="col-margin" aria-label="Lab notes">
+      <dl class="labnotes">
+        <div><dt data-i18n="ch1.hypK">Hypothesis</dt><dd data-i18n="ch1.hyp">Fun is infrastructure.</dd></div>
+        <div><dt data-i18n="ch1.methK">Method</dt><dd data-i18n="ch1.meth">Give a little money to first-time hosts. Get out of the way.</dd></div>
+        <div><dt data-i18n="ch1.instK">Instruments</dt><dd data-i18n="ch1.inst">$150, a flyer, a folding table.</dd></div>
+      </dl>
+      <img class="margin-obj tilt-r" src="Images/objects/kit-3.webp" width="439" height="600" alt="" loading="lazy">
+    </aside>
+  </div>
+</section>
+
+<!-- ============ DIVIDER · NOTICE ============ -->
+<aside class="propaganda" aria-label="Notice">
+  <div class="diagram small">
+    <p class="dg-1" data-i18n="d1.a">Notice to all residents of Los Angeles</p>
+    <svg class="arrow" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path d="M38 0h44v34h38L60 70 0 34h38z"/></svg>
+    <p class="dg-2" data-i18n="d1.b">You are hereby invited to the party.</p>
+    <svg class="arrow" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path d="M38 0h44v34h38L60 70 0 34h38z"/></svg>
+    <p class="dg-3" data-i18n="d1.c">Bring a chair · Bring a neighbor</p>
+  </div>
+</aside>
+
+<!-- ============ 02 · HOW IT WORKED ============
+     Text from the original Block Party Fund site, lightly tightened. -->
+<section class="chapter" id="method" aria-labelledby="ch2-h">
+  <header class="ch-head">
+    <p class="ch-num" aria-hidden="true">02</p>
+    <h2 id="ch2-h" class="split" data-i18n="ch2.h">We pay. You party.</h2>
+  </header>
+  <div class="ch-grid">
+    <div class="col-text">
+      <p data-i18n="ch2.p1">The fund was a micro-grant and a party festival in one. The application took about five minutes. No experience required — we especially wanted people who had never hosted anything in their life.</p>
+      <div class="pair">
+        <div class="pair-cell">
+          <h3 data-i18n="ch2.payH">We pay</h3>
+          <p data-i18n="ch2.pay">Be the one who opens the door. We fund supplies, materials or food and help you pull it off.</p>
+        </div>
+        <span class="pair-arrow" aria-hidden="true">→</span>
+        <div class="pair-cell">
+          <h3 data-i18n="ch2.partyH">You party</h3>
+          <p data-i18n="ch2.party">Invite your neighbors over for a dinner party, a porch stoop hang, a carne asada. You know what's best for your neighborhood.</p>
+        </div>
+      </div>
+      <h3 class="sub" data-i18n="ch2.countsH">What counts as a party?</h3>
+      <p data-i18n="ch2.counts">Anything that gets neighbors together around the place you share. A backyard dinner. A porch hang. A stoop happy hour. A block party. A park picnic. A dance. A clean-up that ends in tacos. If it brings the people near you into the same place, it counts.</p>
+      <dl class="terms">
+        <div><dt data-i18n="ch2.notK">What we didn't fund</dt><dd data-i18n="ch2.not">Fundraisers, business promos, or events for a specific cause or campaign. Just your block, and the people on it.</dd></div>
+        <div><dt data-i18n="ch2.paidK">How hosts got paid</dt><dd data-i18n="ch2.paid">Directly — Venmo, PayPal or a Visa gift card — through our partner With Neighbors, usually within a week of being selected.</dd></div>
+        <div><dt data-i18n="ch2.afterK">What we asked for afterward</dt><dd data-i18n="ch2.after">One photo (faces optional) and a short story. Lightweight, we promise.</dd></div>
+      </dl>
+    </div>
+    <aside class="col-margin" aria-labelledby="timeline-h">
+      <h3 id="timeline-h" class="mono-k" data-i18n="ch2.tlH">Timeline</h3>
+      <ol class="timeline">
+        <li><span class="t" data-i18n="ch2.t1k">Sept 2026</span> <span data-i18n="ch2.t1">Applications open</span></li>
+        <li><span class="t" data-i18n="ch2.t2k">Sept 28</span> <span data-i18n="ch2.t2">Applications close</span></li>
+        <li><span class="t" data-i18n="ch2.t3k">Early Oct</span> <span data-i18n="ch2.t3">Hosts selected</span></li>
+        <li><span class="t" data-i18n="ch2.t4k">Oct 23 – Nov 6</span> <span data-i18n="ch2.t4">Nine parties</span></li>
+        <li><span class="t" data-i18n="ch2.t5k">Nov</span> <span data-i18n="ch2.t5">Close-out review with hosts</span></li>
+      </ol>
+      <img class="margin-obj tilt-l" src="Images/objects/kit-1.webp" width="439" height="600" alt="" loading="lazy">
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 03 · THE CAMPAIGN ============
+     Black full-bleed band. Oversized carousel of the 9 launch posts (scroll-snap + buttons),
+     then three Instagram videos as click-to-load cards (nothing loads from Instagram until pressed). -->
+<section class="chapter dark" id="campaign" aria-labelledby="ch3-h">
+  <header class="ch-head">
+    <p class="ch-num" aria-hidden="true">03</p>
+    <h2 id="ch3-h" class="split" data-i18n="ch3.h">Party fever is taking over the city</h2>
+  </header>
+  <div class="ch-grid">
+    <div class="col-text">
+      <p data-i18n="ch3.p1">Something is catching on across Los Angeles. Neighbors are dragging tables into driveways, stringing lights across porches, and turning their blocks into places where the people who live beside each other actually meet.</p>
+      <p data-i18n="ch3.p2">We recruited hosts the way you'd promote a block party, only bigger: a launch carousel, short videos, a newsletter, and a map where neighbors who weren't ready to host could drop a pin.</p>
+    </div>
+  </div>
+  <div class="carousel" aria-roledescription="carousel" aria-labelledby="car-h">
+    <div class="car-head">
+      <h3 id="car-h" class="mono-k" data-i18n="ch3.carH">The launch campaign · Sept 2026</h3>
+      <div class="car-btns">
+        <button type="button" class="car-prev" aria-controls="car-track"><span aria-hidden="true">←</span><span class="vh" data-i18n="ui.prev">Previous</span></button>
+        <span class="car-count mono-k" aria-live="polite"><span class="car-i">1</span> / <span class="car-n">9</span></span>
+        <button type="button" class="car-next" aria-controls="car-track"><span aria-hidden="true">→</span><span class="vh" data-i18n="ui.next">Next</span></button>
+      </div>
+    </div>
+    <ul class="car-track" id="car-track" tabindex="0" aria-label="Campaign posts">
+      <li class="car-item"><img src="Images/campaign/post-46-1200.jpg" srcset="Images/campaign/post-46-700.jpg 700w, Images/campaign/post-46-1200.jpg 1080w" sizes="(min-width: 900px) 30vw, 78vw" width="1080" height="1350" alt="We want to give you $150 to throw a party for your neighbors. www.utopias.world" data-i18n-alt="post.46.alt" loading="lazy" decoding="async"></li>
+      <li class="car-item"><img src="Images/campaign/post-54-1200.jpg" srcset="Images/campaign/post-54-700.jpg 700w, Images/campaign/post-54-1200.jpg 1080w" sizes="(min-width: 900px) 30vw, 78vw" width="1080" height="1350" alt="No really — here&#x27;s how it works. We pay: we&#x27;ll fund supplies, materials, or food and help you pull it off, even if you&#x27;ve never hosted anything in your life. You party: invite your neighbors over." data-i18n-alt="post.54.alt" loading="lazy" decoding="async"></li>
+      <li class="car-item"><img src="Images/campaign/post-60-1200.jpg" srcset="Images/campaign/post-60-700.jpg 700w, Images/campaign/post-60-1200.jpg 1080w" sizes="(min-width: 900px) 30vw, 78vw" width="1080" height="1350" alt="What counts as a party? It could be a dance party, potluck, game night, field day, cookout, dinner party — and so much more." data-i18n-alt="post.60.alt" loading="lazy" decoding="async"></li>
+      <li class="car-item"><img src="Images/campaign/post-62-1200.jpg" srcset="Images/campaign/post-62-700.jpg 700w, Images/campaign/post-62-1200.jpg 1080w" sizes="(min-width: 900px) 30vw, 78vw" width="1080" height="1350" alt="What if I don&#x27;t know my neighbors? That&#x27;s the whole point! Knowing your neighbors is critical for thriving communities, and a party is one of the best tools to meet someone." data-i18n-alt="post.62.alt" loading="lazy" decoding="async"></li>
+      <li class="car-item"><img src="Images/campaign/post-63-1200.jpg" srcset="Images/campaign/post-63-700.jpg 700w, Images/campaign/post-63-1200.jpg 1080w" sizes="(min-width: 900px) 30vw, 78vw" width="1080" height="1350" alt="But I&#x27;ve never hosted before. That is also the point! Any neighbor is welcome to apply, but there is a preference for first-time hosts." data-i18n-alt="post.63.alt" loading="lazy" decoding="async"></li>
+      <li class="car-item"><img src="Images/campaign/post-64-1200.jpg" srcset="Images/campaign/post-64-700.jpg 700w, Images/campaign/post-64-1200.jpg 1080w" sizes="(min-width: 900px) 30vw, 78vw" width="1080" height="1350" alt="How much work is it really? As little as a porch and a bag of chips. All we ask is that you invite your neighbors and share a photo with us after." data-i18n-alt="post.64.alt" loading="lazy" decoding="async"></li>
+      <li class="car-item"><img src="Images/campaign/post-65-1200.jpg" srcset="Images/campaign/post-65-700.jpg 700w, Images/campaign/post-65-1200.jpg 1080w" sizes="(min-width: 900px) 30vw, 78vw" width="1080" height="1350" alt="Party fever is taking over LA. Neighbors are dragging tables into driveways, stringing lights across porches, and turning their blocks into the places where people can actually meet." data-i18n-alt="post.65.alt" loading="lazy" decoding="async"></li>
+      <li class="car-item"><img src="Images/campaign/post-67-1200.jpg" srcset="Images/campaign/post-67-700.jpg 700w, Images/campaign/post-67-1200.jpg 1080w" sizes="(min-width: 900px) 30vw, 78vw" width="1080" height="1350" alt="Block Party Fund poster: Want $150 to throw a party for your neighbors? What party will you host? Dinner party, carne asada, dance off, game night, field day, story slam, craft day, potluck, donuts and coffee, something else." data-i18n-alt="post.67.alt" loading="lazy" decoding="async"></li>
+      <li class="car-item"><img src="Images/campaign/post-68-1200.jpg" srcset="Images/campaign/post-68-700.jpg 700w, Images/campaign/post-68-1200.jpg 1080w" sizes="(min-width: 900px) 30vw, 78vw" width="1080" height="1350" alt="But what can I spend it on? Anything that keeps the neighborly fun alive — a collage of chairs, food, drinks, games and decorations." data-i18n-alt="post.68.alt" loading="lazy" decoding="async"></li>
+    </ul>
+  </div>
+  <div class="videos">
+    <h3 class="mono-k" data-i18n="ch3.vidH">Videos</h3>
+    <ul class="vid-list">
+      <li class="vid" data-ig="DdXn5VcRJSm"><div class="vid-frame"><img class="vid-cloud" src="Images/drawings/drawing-4.svg" width="300" height="140" alt="" loading="lazy"><p class="vid-label"><span data-i18n="ch3.video">Video</span> 1</p><button type="button" class="vid-play"><span class="tri" aria-hidden="true"></span><span data-i18n="ch3.play">Play video</span><span class="vh"> 1</span></button></div><a class="vid-link" href="https://www.instagram.com/p/DdXn5VcRJSm/" target="_blank" rel="noopener"><span data-i18n="ch3.open">Open on Instagram</span> <span aria-hidden="true">↗</span><span class="vh" data-i18n="ui.newTab">(opens in a new tab)</span></a></li>
+      <li class="vid" data-ig="Ddrv-HpyqCz"><div class="vid-frame"><img class="vid-cloud" src="Images/drawings/drawing-4.svg" width="300" height="140" alt="" loading="lazy"><p class="vid-label"><span data-i18n="ch3.video">Video</span> 2</p><button type="button" class="vid-play"><span class="tri" aria-hidden="true"></span><span data-i18n="ch3.play">Play video</span><span class="vh"> 2</span></button></div><a class="vid-link" href="https://www.instagram.com/p/Ddrv-HpyqCz/" target="_blank" rel="noopener"><span data-i18n="ch3.open">Open on Instagram</span> <span aria-hidden="true">↗</span><span class="vh" data-i18n="ui.newTab">(opens in a new tab)</span></a></li>
+      <li class="vid" data-ig="Dd-F17JNQAd"><div class="vid-frame"><img class="vid-cloud" src="Images/drawings/drawing-4.svg" width="300" height="140" alt="" loading="lazy"><p class="vid-label"><span data-i18n="ch3.video">Video</span> 3</p><button type="button" class="vid-play"><span class="tri" aria-hidden="true"></span><span data-i18n="ch3.play">Play video</span><span class="vh"> 3</span></button></div><a class="vid-link" href="https://www.instagram.com/p/Dd-F17JNQAd/" target="_blank" rel="noopener"><span data-i18n="ch3.open">Open on Instagram</span> <span aria-hidden="true">↗</span><span class="vh" data-i18n="ui.newTab">(opens in a new tab)</span></a></li>
+    </ul>
+    <p class="vid-note mono-k" data-i18n="ch3.vidNote">Videos play from Instagram once you press play.</p>
+  </div>
+</section>
+
+<!-- ============ DIVIDER · BOOGIE ============ -->
+<aside class="propaganda boogie" aria-label="Slogan">
+  <img class="spk spk-l" src="Images/drawings/drawing-2.svg" width="120" height="190" alt="" loading="lazy">
+  <div class="boogie-box">
+    <img class="cloud" src="Images/drawings/drawing-3.svg" width="300" height="140" alt="" loading="lazy">
+    <p data-i18n="d2.a">A place where we can all boogie together</p>
+  </div>
+  <img class="spk spk-r" src="Images/drawings/drawing-1.svg" width="120" height="190" alt="" loading="lazy">
+</aside>
+
+<!-- ============ 04 · THE PARTIES ============
+     One "field note" per host, in date order. Each host is credited as an author.
+     Hosts' words are kept exactly as written (see README for flagged typos).
+     In Spanish mode, a labeled translation appears under each field note. -->
+<section class="chapter" id="parties" aria-labelledby="ch4-h">
+  <header class="ch-head">
+    <p class="ch-num" aria-hidden="true">04</p>
+    <h2 id="ch4-h" class="split" data-i18n="ch4.h">The parties</h2>
+  </header>
+  <div class="ch-grid">
+    <div class="col-text">
+      <p data-i18n="ch4.p1">Nine hosts. Nine blocks. Nine ideas of what a party could be — a breakfast with free groceries, a rooftop horror movie, acupuncture by firelight. Here is each party in its host's own words, alongside what they made: flyers, food, and the things left on the table.</p>
+    </div>
+    <aside class="col-margin">
+      <p class="faces-note"><span class="mono-k" data-i18n="ch4.facesK">A note on faces</span> <span data-i18n="ch4.faces">We asked hosts for one photo, faces optional. Here, faces are covered with party favors or blurred. The party is the subject.</span></p>
+    </aside>
+  </div>
+
+  <!-- Field note 01 · Yajaira -->
+  <article class="note" id="note-yajaira" aria-labelledby="nh-yajaira" style="--accent:var(--pink)">
+    <dl class="note-meta"><div><dt data-i18n="note.noK">Field note</dt><dd>Nº 01</dd></div><div><dt data-i18n="note.hostK">Host</dt><dd>Yajaira</dd></div><div><dt data-i18n="note.whenK">When</dt><dd data-i18n="n1.when">Fri Oct 23 · 6 pm</dd></div><div><dt data-i18n="note.fmtK">Format</dt><dd data-i18n="n1.fmt">Acupuncture, food, art &amp; more</dd></div><div><dt data-i18n="note.whereK">Where</dt><dd data-i18n="n1.where">[neighborhood]</dd></div></dl>
+    <h3 id="nh-yajaira" class="note-title" lang="es">¡Convivio de Vecinos!</h3>
+    <div class="note-body">
+      <figure class="testimony">
+        <figcaption class="byline"><span data-i18n="note.by">By</span> Yajaira, <span data-i18n="note.host">host</span></figcaption>
+        <blockquote lang="en">
+          <p>Yeah! Id def say that having a crew to help with set up, break down, food, and facilitation are other activities are super key in distributing the load. Not all the same ppl who help with all of these things but those who will support with some tasks and other folks with others.</p>
+          <p>And if you need to finish a task before answering to someone who's calling your attention, give yourself that moment of pause. Bc it may happen all night and i def was annoyed by the end of it lol it's no ones fault but looking back i need to ask ppl to give me a sec while i finish something.</p>
+          <p>Yeah for me there is a lot of enjoyment that comes from being in service to other people. and i loooooved offering acu to ppl whos first time it was receiving but by then i had taken some time to sit and eat (even just a little) and those moments of integration were helpful.</p>
+        </blockquote>
+        <div class="translation" lang="es">
+          <p class="mono-k" data-i18n="note.trK">Translated from English</p>
+          <p>¡Sí! Definitivamente diría que tener un equipo que ayude a montar, recoger, con la comida, la facilitación y otras actividades es clave para repartir la carga. No tienen que ser las mismas personas para todo, sino gente que apoye con unas tareas y otra gente con otras.</p>
+          <p>Y si necesitas terminar algo antes de atender a alguien que te está llamando, date ese momento de pausa. Porque puede pasar toda la noche, y la verdad al final ya estaba fastidiada jaja; no es culpa de nadie, pero viéndolo en retrospectiva necesito pedirle a la gente que me dé un segundo mientras termino algo.</p>
+          <p>Sí, para mí hay mucho gozo en estar al servicio de otras personas. Y me encantóóó ofrecer acu a gente que la recibía por primera vez, pero para entonces ya me había tomado un tiempo para sentarme a comer (aunque fuera un poquito), y esos momentos de integración me ayudaron.</p>
+        </div>
+      </figure>
+      <aside class="note-margin">
+        <figure class="flyer tilt-l"><button type="button" class="ph-btn" data-full="Images/photos/yajaira-flyer-700.jpg"><img src="Images/photos/yajaira-flyer-700.jpg" srcset="Images/photos/yajaira-flyer-700.jpg 700w" sizes="(min-width: 900px) 24vw, 70vw" width="1143" height="1600" alt="Hand-made flyer over a photo of red roses: ¡Convivio de Vecinos! Acupuntura, comida, arte y más. Viernes, 23 de octubre a las 6 PM." data-i18n-alt="ph.yajaira-flyer.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 1.1</span> <span data-i18n="ph.yajaira-flyer.cap">Yajaira's flyer</span></figcaption></figure>
+      </aside>
+    </div>
+    <ul class="photos p6">
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/yajaira-firepit-wide-2000.jpg"><img src="Images/photos/yajaira-firepit-wide-1200.jpg" srcset="Images/photos/yajaira-firepit-wide-700.jpg 700w, Images/photos/yajaira-firepit-wide-1200.jpg 1200w, Images/photos/yajaira-firepit-wide-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="3024" height="4032" alt="Neighbors on folding chairs around a small fire pit at night, under a green canopy, string lights and papel picado. Faces are blurred." data-i18n-alt="ph.yajaira-firepit-wide.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 1.2</span> <span data-i18n="ph.yajaira-firepit-wide.cap">Around the fire pit. Faces blurred at the host's request.</span></figcaption></figure></li>
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/yajaira-acupuncture-2000.jpg"><img src="Images/photos/yajaira-acupuncture-1200.jpg" srcset="Images/photos/yajaira-acupuncture-700.jpg 700w, Images/photos/yajaira-acupuncture-1200.jpg 1200w, Images/photos/yajaira-acupuncture-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="3024" height="4032" alt="By the light of a headlamp, a practitioner places ear acupuncture on a seated neighbor. Faces are covered or blurred." data-i18n-alt="ph.yajaira-acupuncture.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 1.3</span> <span data-i18n="ph.yajaira-acupuncture.cap">Acupuncture for first-timers.</span></figcaption></figure></li>
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/yajaira-kid-drawing-2000.jpg"><img src="Images/photos/yajaira-kid-drawing-1200.jpg" srcset="Images/photos/yajaira-kid-drawing-700.jpg 700w, Images/photos/yajaira-kid-drawing-1200.jpg 1200w, Images/photos/yajaira-kid-drawing-2000.jpg 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="4032" height="3024" alt="A person holds a crayon drawing in front of their face: a house, a pool, a slide and handwritten wishes for more places to play." data-i18n-alt="ph.yajaira-kid-drawing.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 1.4</span> <span data-i18n="ph.yajaira-kid-drawing.cap">A drawing of the block someone wants.</span></figcaption></figure></li>
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/yajaira-papel-eave-2000.jpg"><img src="Images/photos/yajaira-papel-eave-1200.jpg" srcset="Images/photos/yajaira-papel-eave-700.jpg 700w, Images/photos/yajaira-papel-eave-1200.jpg 1200w, Images/photos/yajaira-papel-eave-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="3024" height="4032" alt="Pink and orange papel picado strung under the eave of a building at night." data-i18n-alt="ph.yajaira-papel-eave.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 1.5</span> <span data-i18n="ph.yajaira-papel-eave.cap">Papel picado under the eave.</span></figcaption></figure></li>
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/yajaira-papel-picado-2000.jpg"><img src="Images/photos/yajaira-papel-picado-1200.jpg" srcset="Images/photos/yajaira-papel-picado-700.jpg 700w, Images/photos/yajaira-papel-picado-1200.jpg 1200w, Images/photos/yajaira-papel-picado-2000.jpg 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="4000" height="3000" alt="Strings of colorful cut-paper papel picado hung across a window." data-i18n-alt="ph.yajaira-papel-picado.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 1.6</span> <span data-i18n="ph.yajaira-papel-picado.cap">Papel picado, before it went up.</span></figcaption></figure></li>
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/yajaira-camote-2000.jpg"><img src="Images/photos/yajaira-camote-1200.jpg" srcset="Images/photos/yajaira-camote-700.jpg 700w, Images/photos/yajaira-camote-1200.jpg 1200w, Images/photos/yajaira-camote-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="2250" height="4000" alt="Halved sweet potatoes in a pan on the stove." data-i18n-alt="ph.yajaira-camote.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 1.7</span> <span data-i18n="ph.yajaira-camote.cap">Camote on the stove.</span></figcaption></figure></li>
+    </ul>
+  </article>
+
+  <!-- Field note 02 · Lidia -->
+  <article class="note" id="note-lidia" aria-labelledby="nh-lidia" style="--accent:var(--green)">
+    <dl class="note-meta"><div><dt data-i18n="note.noK">Field note</dt><dd>Nº 02</dd></div><div><dt data-i18n="note.hostK">Host</dt><dd>Lidia</dd></div><div><dt data-i18n="note.whenK">When</dt><dd data-i18n="n2.when">Sun Oct 25 · 11 am – 2 pm</dd></div><div><dt data-i18n="note.fmtK">Format</dt><dd data-i18n="n2.fmt">Breakfast + free groceries</dd></div><div><dt data-i18n="note.whereK">Where</dt><dd data-i18n="n2.where">[neighborhood]</dd></div></dl>
+    <h3 id="nh-lidia" class="note-title" lang="es">Convivio y Dispensa</h3>
+    <div class="note-body">
+      <figure class="testimony">
+        <figcaption class="byline"><span data-i18n="note.by">By</span> Lidia, <span data-i18n="note.host">host</span></figcaption>
+        <blockquote lang="en">
+          <p class="lead-line">Community is built when we treat each other as neighbors.</p>
+          <p>With the support of Utopia World, I hosted my second "Comida y convivió" with my senior neighbor. The Thursday prior, She and I walked around our block, handing out flyers to our other neighbors, inviting them to a meal and for some groceries on Sunday, October 25. My neighbor cooked carne con chile, beans, and potatoes. we made eggs and rice and had a little burrito station for people to build their own burritos. We had groceries from World Harvest Food Bank that we shared and we got to sit and talk to about 15 to 20 neighbors throughout the duration of 11 to 3/4p.m. We originally were going to stay until 2pm but we ended up staying later, because of all the conversation we were having.</p>
+          <p>It was a multi generation group families with all of their kids, coming to eat a senior citizens, who were taking their walks, or who had heard about the food distro on the Facebook group where I shared the flyer. We talked about tenants' rights. We talked about our neighborhood events, chismes, and the history on our block. we all emphasized the need to get to know each other more. Recognize each other's faces, and promised to say hello to one another in the future. These are the ways we can keep each other safe.</p>
+          <p>We also talked about what makes a good party neighbors. Gave us suggestions about how we can improve our party, set up and environment for a future event. They suggested more appetizer like foods to make it easier on us as organizing people, and to add music and some decorations. I think that's definitely something I can do for the future.</p>
+          <p>I'm really glad I had this opportunity to get to know my neighbors a little bit more. Now I am more connected with my neighborhood, having only lived on this block for a year. I felt welcomed, and while they all have a long history on this block, they included me, and I felt part of the fold.</p>
+          <p>This is how we respect each other. This is how we learned about our rights and we did it all in a way that didn't feel like it was political organizing, or turn anyone off.</p>
+          <p>we definitely were organizing however, but this felt like we weren't organizing for a better future. Now.</p>
+        </blockquote>
+        <div class="translation" lang="es">
+          <p class="mono-k" data-i18n="note.trK">Translated from English</p>
+          <p class="lead-line">La comunidad se construye cuando nos tratamos como vecinas y vecinos.</p>
+          <p>Con el apoyo de Utopia World, organicé mi segundo “Comida y convivió” con mi vecina de la tercera edad. El jueves anterior, ella y yo recorrimos la cuadra repartiendo volantes a los demás vecinos, invitándolos a comer y a llevarse algo de despensa el domingo 25 de octubre. Mi vecina cocinó carne con chile, frijoles y papas. Nosotras hicimos huevos y arroz, y pusimos una barrita para que cada quien armara su propio burrito. Compartimos despensa del World Harvest Food Bank y pudimos sentarnos a platicar con unos 15 a 20 vecinos entre las 11 y las 3 o 4 p.m. Pensábamos quedarnos hasta las 2, pero nos quedamos más tarde por todas las conversaciones que se dieron.</p>
+          <p>Fue un grupo de varias generaciones: familias con todos sus hijos que vinieron a comer, personas mayores que salían a caminar o que se enteraron de la despensa en el grupo de Facebook donde compartí el volante. Hablamos de los derechos de inquilinos. Hablamos de los eventos del barrio, de chismes y de la historia de nuestra cuadra. Todos coincidimos en que necesitamos conocernos más, reconocernos las caras, y prometimos saludarnos de ahora en adelante. Así es como podemos cuidarnos unos a otros.</p>
+          <p>También platicamos sobre qué hace a unos buenos vecinos de fiesta. Nos dieron sugerencias para mejorar la fiesta, el montaje y el ambiente para un próximo evento. Sugirieron comida más tipo botana, para que fuera más fácil para quienes organizamos, y agregar música y algo de decoración. Creo que definitivamente es algo que puedo hacer en el futuro.</p>
+          <p>Me da mucho gusto haber tenido esta oportunidad de conocer un poco más a mis vecinos. Ahora estoy más conectada con mi barrio, aunque solo llevo un año viviendo en esta cuadra. Me sentí bienvenida y, aunque ellos tienen una larga historia en esta cuadra, me incluyeron y me sentí parte del grupo.</p>
+          <p>Así es como nos respetamos. Así aprendimos sobre nuestros derechos, y lo hicimos de una forma que no se sintió como organización política ni ahuyentó a nadie.</p>
+          <p>Definitivamente sí estábamos organizándonos, pero se sintió como que no estábamos organizándonos por un futuro mejor. Ahora.</p>
+        </div>
+      </figure>
+      <aside class="note-margin">
+        <figure class="flyer tilt-r"><button type="button" class="ph-btn" data-full="Images/photos/lidia-flyer-1200.jpg"><img src="Images/photos/lidia-flyer-1200.jpg" srcset="Images/photos/lidia-flyer-700.jpg 700w, Images/photos/lidia-flyer-1200.jpg 1200w" sizes="(min-width: 900px) 24vw, 70vw" width="1237" height="1600" alt="Lime-green flyer in bold black type: Convivio y Dispensa, Sunday 25 October, 11am–2pm. Free groceries, get to know your neighbors, enjoy a delicious breakfast. Comida gratis, conoce a tus vecinos, disfruta un delicioso desayuno. Sponsored by utopias.world. The street location is covered." data-i18n-alt="ph.lidia-flyer.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 2.1</span> <span data-i18n="ph.lidia-flyer.cap">Lidia's flyer, in English and Spanish</span></figcaption></figure>
+      </aside>
+    </div>
+    <ul class="photos p1">
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/lidia-table-2000.jpg"><img src="Images/photos/lidia-table-1200.jpg" srcset="Images/photos/lidia-table-700.jpg 700w, Images/photos/lidia-table-1200.jpg 1200w, Images/photos/lidia-table-2000.jpg 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="4032" height="3024" alt="Under a purple canopy, folding tables hold crates of produce, pumpkins, watermelon, rice cookers and drinks; a small dog lies by the cooler." data-i18n-alt="ph.lidia-table.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 2.2</span> <span data-i18n="ph.lidia-table.cap">Groceries from World Harvest Food Bank, breakfast, and a dog guarding the cooler.</span></figcaption></figure></li>
+    </ul>
+  </article>
+
+  <!-- Field note 03 · Beatrice -->
+  <article class="note" id="note-beatrice" aria-labelledby="nh-beatrice" style="--accent:var(--blue)">
+    <dl class="note-meta"><div><dt data-i18n="note.noK">Field note</dt><dd>Nº 03</dd></div><div><dt data-i18n="note.hostK">Host</dt><dd>Beatrice</dd></div><div><dt data-i18n="note.whenK">When</dt><dd data-i18n="n3.when">Sun Oct 25 · 7 pm</dd></div><div><dt data-i18n="note.fmtK">Format</dt><dd data-i18n="n3.fmt">Rooftop movie night</dd></div><div><dt data-i18n="note.whereK">Where</dt><dd data-i18n="n3.where">Downtown</dd></div></dl>
+    <h3 id="nh-beatrice" class="note-title">Secret Movie: Halloween Movie Night</h3>
+    <div class="note-body">
+      <figure class="testimony pending">
+        <figcaption class="byline"><span data-i18n="note.by">By</span> Beatrice, <span data-i18n="note.host">host</span></figcaption>
+        <p class="placeholder" data-i18n="note.pending">[Field note to come. The host's own account of the party goes here, in their words.]</p>
+      </figure>
+      <aside class="note-margin">
+        <figure class="flyer tilt-r"><button type="button" class="ph-btn" data-full="Images/photos/beatrice-flyer-700.jpg"><img src="Images/photos/beatrice-flyer-700.jpg" srcset="Images/photos/beatrice-flyer-700.jpg 700w" sizes="(min-width: 900px) 24vw, 70vw" width="1024" height="1280" alt="Flyer: Secret Movie, Halloween Movie Night. &quot;I can&#x27;t believe there&#x27;s a Ghost Adventures episode about the Roxie Theatre next door! And a secret movie.&quot; Date: Sunday Oct 25 at 7:00 PM. Pizza and soda included with RSVP. The location and RSVP code are covered." data-i18n-alt="ph.beatrice-flyer.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 3.1</span> <span data-i18n="ph.beatrice-flyer.cap">Beatrice's flyer</span></figcaption></figure>
+      </aside>
+    </div>
+    <ul class="photos p1">
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/beatrice-rooftop-2000.jpg"><img src="Images/photos/beatrice-rooftop-1200.jpg" srcset="Images/photos/beatrice-rooftop-700.jpg 700w, Images/photos/beatrice-rooftop-1200.jpg 1200w, Images/photos/beatrice-rooftop-2000.jpg 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="4032" height="3024" alt="Neighbors wrapped in blankets on a rooftop at night, facing a projector screen under a shade sail and string lights, with downtown towers behind. Faces are blurred or covered." data-i18n-alt="ph.beatrice-rooftop.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 3.2</span> <span data-i18n="ph.beatrice-rooftop.cap">Movie night on the roof.</span></figcaption></figure></li>
+    </ul>
+  </article>
+
+  <!-- Field note 04 · Erin -->
+  <article class="note" id="note-erin" aria-labelledby="nh-erin" style="--accent:var(--orange)">
+    <dl class="note-meta"><div><dt data-i18n="note.noK">Field note</dt><dd>Nº 04</dd></div><div><dt data-i18n="note.hostK">Host</dt><dd>Erin</dd></div><div><dt data-i18n="note.whenK">When</dt><dd data-i18n="n4.when">Sat Oct 31 · 11 am – 2 pm</dd></div><div><dt data-i18n="note.fmtK">Format</dt><dd data-i18n="n4.fmt">Halloween block party</dd></div><div><dt data-i18n="note.whereK">Where</dt><dd data-i18n="n4.where">[neighborhood]</dd></div></dl>
+    <h3 id="nh-erin" class="note-title">Del Rio Block Party</h3>
+    <div class="note-body">
+      <figure class="testimony">
+        <figcaption class="byline"><span data-i18n="note.by">By</span> Erin, <span data-i18n="note.host">host</span></figcaption>
+        <blockquote lang="en">
+          <p>We had our block party today and it was an overwhelming success - so many new folks, kids, good vibes and neighborhood love.</p>
+          <p>What I heard a lot was so much gratitude for getting over the hump of “we should do that” to it’s happening. Many people were fascinated with the grant and wanted to know more about the process for wanting to replicate something on their street.</p>
+          <p>Thank you for this opportunity!</p>
+        </blockquote>
+        <div class="translation" lang="es">
+          <p class="mono-k" data-i18n="note.trK">Translated from English</p>
+          <p>Hoy tuvimos nuestra fiesta de cuadra y fue un éxito rotundo: muchísima gente nueva, peques, buena vibra y amor de barrio.</p>
+          <p>Lo que más escuché fue mucha gratitud por pasar del “deberíamos hacer eso” a que esté pasando. Mucha gente estaba fascinada con el fondo y quería saber más sobre el proceso para hacer algo así en su propia calle.</p>
+          <p>¡Gracias por esta oportunidad!</p>
+        </div>
+      </figure>
+      <aside class="note-margin">
+        <figure class="flyer tilt-l"><button type="button" class="ph-btn" data-full="Images/photos/erin-flyer-700.jpg"><img src="Images/photos/erin-flyer-700.jpg" srcset="Images/photos/erin-flyer-700.jpg 700w" sizes="(min-width: 900px) 24vw, 70vw" width="786" height="1146" alt="Halloween flyer with bats, a ghost, skulls and a black cat: Del Rio Block Party, Oct 31, 11 am to 2 pm. The location and phone number are covered." data-i18n-alt="ph.erin-flyer.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 4.1</span> <span data-i18n="ph.erin-flyer.cap">Erin's flyer</span></figcaption></figure>
+      </aside>
+    </div>
+    <ul class="photos p4">
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/erin-street-2000.jpg"><img src="Images/photos/erin-street-1200.jpg" srcset="Images/photos/erin-street-700.jpg 700w, Images/photos/erin-street-1200.jpg 1200w, Images/photos/erin-street-2000.jpg 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="4032" height="3024" alt="A residential street with two blue canopies, folding tables, a white bounce castle and dozens of neighbors." data-i18n-alt="ph.erin-street.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 4.2</span> <span data-i18n="ph.erin-street.cap">The block, out in the street.</span></figcaption></figure></li>
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/erin-haunted-house-2000.jpg"><img src="Images/photos/erin-haunted-house-1200.jpg" srcset="Images/photos/erin-haunted-house-700.jpg 700w, Images/photos/erin-haunted-house-1200.jpg 1200w, Images/photos/erin-haunted-house-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="3024" height="4032" alt="A cardboard haunted house labeled Haunted Hoop Toss, mini pumpkins on a table, a white bounce castle behind." data-i18n-alt="ph.erin-haunted-house.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 4.3</span> <span data-i18n="ph.erin-haunted-house.cap">A cardboard haunted-house hoop toss.</span></figcaption></figure></li>
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/erin-chalk-2000.jpg"><img src="Images/photos/erin-chalk-1200.jpg" srcset="Images/photos/erin-chalk-700.jpg 700w, Images/photos/erin-chalk-1200.jpg 1200w, Images/photos/erin-chalk-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="3024" height="4032" alt="Chalk drawings on the sidewalk and curb: a ghost, a jack-o&#x27;-lantern, a black cat and a spiderweb." data-i18n-alt="ph.erin-chalk.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 4.4</span> <span data-i18n="ph.erin-chalk.cap">Sidewalk chalk.</span></figcaption></figure></li>
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/erin-corgi-2000.jpg"><img src="Images/photos/erin-corgi-1200.jpg" srcset="Images/photos/erin-corgi-700.jpg 700w, Images/photos/erin-corgi-1200.jpg 1200w, Images/photos/erin-corgi-2000.jpg 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="4032" height="3024" alt="A corgi in a green triceratops costume, tongue out." data-i18n-alt="ph.erin-corgi.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 4.5</span> <span data-i18n="ph.erin-corgi.cap">Guest of honor.</span></figcaption></figure></li>
+    </ul>
+  </article>
+
+  <!-- Field note 05 · Zac -->
+  <article class="note" id="note-zac" aria-labelledby="nh-zac" style="--accent:var(--pink)">
+    <dl class="note-meta"><div><dt data-i18n="note.noK">Field note</dt><dd>Nº 05</dd></div><div><dt data-i18n="note.hostK">Host</dt><dd>Zac</dd></div><div><dt data-i18n="note.whenK">When</dt><dd data-i18n="n5.when">Sun Nov 1 · 5 pm</dd></div><div><dt data-i18n="note.fmtK">Format</dt><dd data-i18n="n5.fmt">Curry night in the courtyard</dd></div><div><dt data-i18n="note.whereK">Where</dt><dd data-i18n="n5.where">[neighborhood]</dd></div></dl>
+    <h3 id="nh-zac" class="note-title">Glow Up</h3>
+    <div class="note-body">
+      <figure class="testimony pending">
+        <figcaption class="byline"><span data-i18n="note.by">By</span> Zac, <span data-i18n="note.host">host</span></figcaption>
+        <p class="placeholder" data-i18n="note.pending">[Field note to come. The host's own account of the party goes here, in their words.]</p>
+      </figure>
+      <aside class="note-margin">
+        <figure class="flyer tilt-r"><button type="button" class="ph-btn" data-full="Images/photos/zac-flyer-700.jpg"><img src="Images/photos/zac-flyer-700.jpg" srcset="Images/photos/zac-flyer-700.jpg 700w" sizes="(min-width: 900px) 24vw, 70vw" width="1024" height="1280" alt="Flyer over a photo of a pink apartment building: Glow up. 5pm, Sunday, Nov. 1. Bring a bowl. Eat curry. Celebrate our paint job. The address is covered." data-i18n-alt="ph.zac-flyer.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 5.1</span> <span data-i18n="ph.zac-flyer.cap">Zac's flyer: “Bring a bowl. Eat curry. Celebrate our paint job.”</span></figcaption></figure>
+      </aside>
+    </div>
+    <ul class="photos p3">
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/zac-courtyard-1-2000.jpg"><img src="Images/photos/zac-courtyard-1-1200.jpg" srcset="Images/photos/zac-courtyard-1-700.jpg 700w, Images/photos/zac-courtyard-1-1200.jpg 1200w, Images/photos/zac-courtyard-1-2000.jpg 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="4032" height="3024" alt="Neighbors gather around folding tables in an apartment courtyard at night. Faces are blurred or turned away." data-i18n-alt="ph.zac-courtyard-1.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 5.2</span> <span data-i18n="ph.zac-courtyard-1.cap">In the courtyard.</span></figcaption></figure></li>
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/zac-curry-2000.jpg"><img src="Images/photos/zac-curry-1200.jpg" srcset="Images/photos/zac-curry-700.jpg 700w, Images/photos/zac-curry-1200.jpg 1200w, Images/photos/zac-curry-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="4284" height="5712" alt="Two pots of vegetable curry on a butcher-block counter." data-i18n-alt="ph.zac-curry.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 5.3</span> <span data-i18n="ph.zac-curry.cap">Two pots of curry.</span></figcaption></figure></li>
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/zac-drinks-overhead-2000.jpg"><img src="Images/photos/zac-drinks-overhead-1200.jpg" srcset="Images/photos/zac-drinks-overhead-700.jpg 700w, Images/photos/zac-drinks-overhead-1200.jpg 1200w, Images/photos/zac-drinks-overhead-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="3024" height="4032" alt="From above: sodas, juices, sparkling water, fruit and chips on a table." data-i18n-alt="ph.zac-drinks-overhead.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 5.4</span> <span data-i18n="ph.zac-drinks-overhead.cap">The drinks table.</span></figcaption></figure></li>
+    </ul>
+  </article>
+
+  <!-- Field note 06 · Atom -->
+  <article class="note" id="note-atom" aria-labelledby="nh-atom" style="--accent:var(--green)">
+    <dl class="note-meta"><div><dt data-i18n="note.noK">Field note</dt><dd>Nº 06</dd></div><div><dt data-i18n="note.hostK">Host</dt><dd>Atom</dd></div><div><dt data-i18n="note.whenK">When</dt><dd data-i18n="n6.when">Fri Nov 6 · 1 – 5 pm</dd></div><div><dt data-i18n="note.fmtK">Format</dt><dd data-i18n="n6.fmt">Craft party in the park</dd></div><div><dt data-i18n="note.whereK">Where</dt><dd data-i18n="n6.where">Griffith Park</dd></div></dl>
+    <h3 id="nh-atom" class="note-title">Fall Harvest Craft Party</h3>
+    <div class="note-body">
+      <figure class="testimony pending">
+        <figcaption class="byline"><span data-i18n="note.by">By</span> Atom, <span data-i18n="note.host">host</span></figcaption>
+        <p class="placeholder" data-i18n="note.pending">[Field note to come. The host's own account of the party goes here, in their words.]</p>
+      </figure>
+      <aside class="note-margin">
+        <figure class="flyer tilt-l"><button type="button" class="ph-btn" data-full="Images/photos/atom-flyer-2000.jpg"><img src="Images/photos/atom-flyer-1200.jpg" srcset="Images/photos/atom-flyer-700.jpg 700w, Images/photos/atom-flyer-1200.jpg 1200w, Images/photos/atom-flyer-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 70vw" width="3600" height="4800" alt="Hand-drawn flyer on kraft paper: Fall Harvest Craft Party. No experience required. Materials provided. We have snacks! Griffith Park Old Zoo picnic area, Friday 11/6, 1 to 5 pm. The QR code is covered." data-i18n-alt="ph.atom-flyer.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 6.1</span> <span data-i18n="ph.atom-flyer.cap">Atom's flyer</span></figcaption></figure>
+      </aside>
+    </div>
+    <ul class="photos p3">
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/atom-mural-2000.jpg"><img src="Images/photos/atom-mural-1200.jpg" srcset="Images/photos/atom-mural-700.jpg 700w, Images/photos/atom-mural-1200.jpg 1200w, Images/photos/atom-mural-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="3024" height="4032" alt="A long sheet of kraft paper covered in neighbors&#x27; drawings: a sun, monsters, a UFO, leaves and fruit." data-i18n-alt="ph.atom-mural.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 6.2</span> <span data-i18n="ph.atom-mural.cap">The table-long drawing.</span></figcaption></figure></li>
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/atom-group-2000.jpg"><img src="Images/photos/atom-group-1200.jpg" srcset="Images/photos/atom-group-700.jpg 700w, Images/photos/atom-group-1200.jpg 1200w, Images/photos/atom-group-2000.jpg 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="4032" height="3024" alt="Six people around a park picnic table covered in art supplies; each face is covered by a party-favor sticker: a balloon, a donut, maracas, a soccer ball, playing cards." data-i18n-alt="ph.atom-group.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 6.3</span> <span data-i18n="ph.atom-group.cap">Around the picnic table.</span></figcaption></figure></li>
+      <li class="ph tall"><figure><button type="button" class="ph-btn" data-full="Images/photos/atom-table-overhead-2000.jpg"><img src="Images/photos/atom-table-overhead-1200.jpg" srcset="Images/photos/atom-table-overhead-700.jpg 700w, Images/photos/atom-table-overhead-1200.jpg 1200w, Images/photos/atom-table-overhead-2000.jpg 2000w" sizes="(min-width: 900px) 24vw, 50vw" width="3024" height="4032" alt="From above: markers, colored pencils, paints and a palette on kraft paper." data-i18n-alt="ph.atom-table-overhead.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 6.4</span> <span data-i18n="ph.atom-table-overhead.cap">Supplies, mid-party.</span></figcaption></figure></li>
+    </ul>
+  </article>
+
+  <!-- Field note 07 · Marina -->
+  <article class="note" id="note-marina" aria-labelledby="nh-marina" style="--accent:var(--blue)">
+    <dl class="note-meta"><div><dt data-i18n="note.noK">Field note</dt><dd>Nº 07</dd></div><div><dt data-i18n="note.hostK">Host</dt><dd>Marina</dd></div><div><dt data-i18n="note.whenK">When</dt><dd data-i18n="n7.when">[date]</dd></div><div><dt data-i18n="note.fmtK">Format</dt><dd data-i18n="n7.fmt">Block party &amp; sidewalk sale</dd></div><div><dt data-i18n="note.whereK">Where</dt><dd data-i18n="n7.where">Los Feliz</dd></div></dl>
+    <h3 id="nh-marina" class="note-title">Los Feliz Block Party &amp; Sidewalk Sale</h3>
+    <div class="note-body">
+      <figure class="testimony pending">
+        <figcaption class="byline"><span data-i18n="note.by">By</span> Marina, <span data-i18n="note.host">host</span></figcaption>
+        <p class="placeholder" data-i18n="note.pending">[Field note to come. The host's own account of the party goes here, in their words.]</p>
+      </figure>
+      <aside class="note-margin">
+        <figure class="flyer tilt-r"><button type="button" class="ph-btn" data-full="Images/photos/marina-avif-700.jpg"><img src="Images/photos/marina-avif-700.jpg" srcset="Images/photos/marina-avif-700.jpg 700w" sizes="(min-width: 900px) 24vw, 70vw" width="920" height="920" alt="Flyer with neon type over a Los Feliz sunset: Los Feliz block party and sidewalk sale. Coffee, food, DJs, thrift, Pilates." data-i18n-alt="ph.marina-avif.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 7.1</span> <span data-i18n="ph.marina-avif.cap">Marina's flyer</span></figcaption></figure>
+      </aside>
+    </div>
+    <ul class="photos p3w">
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/marina-coffee-700.jpg"><img src="Images/photos/marina-coffee-700.jpg" srcset="Images/photos/marina-coffee-700.jpg 700w" sizes="(min-width: 900px) 46vw, 100vw" width="1024" height="682" alt="Neighbors with yoga mats line up at a sidewalk espresso bar beside a rack of thrift clothes; faces are covered with donut and playing-card stickers." data-i18n-alt="ph.marina-coffee.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 7.2</span> <span data-i18n="ph.marina-coffee.cap">Coffee pop-up and thrift rack.</span></figcaption></figure></li>
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/marina-menu-700.jpg"><img src="Images/photos/marina-menu-700.jpg" srcset="Images/photos/marina-menu-700.jpg 700w" sizes="(min-width: 900px) 46vw, 100vw" width="1024" height="682" alt="A hand-drawn coffee menu taped to a cart: espresso, Americano, cold brew, latte, five dollars, hot or cold." data-i18n-alt="ph.marina-menu.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 7.3</span> <span data-i18n="ph.marina-menu.cap">The menu.</span></figcaption></figure></li>
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/marina-swap-700.jpg"><img src="Images/photos/marina-swap-700.jpg" srcset="Images/photos/marina-swap-700.jpg 700w" sizes="(min-width: 900px) 46vw, 100vw" width="1024" height="682" alt="A neighbor holds up a pair of jeans at a sidewalk clothing table." data-i18n-alt="ph.marina-swap.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 7.4</span> <span data-i18n="ph.marina-swap.cap">Sidewalk sale.</span></figcaption></figure></li>
+    </ul>
+  </article>
+
+  <!-- Field note 08 · Pedro -->
+  <article class="note" id="note-pedro" aria-labelledby="nh-pedro" style="--accent:var(--orange)">
+    <dl class="note-meta"><div><dt data-i18n="note.noK">Field note</dt><dd>Nº 08</dd></div><div><dt data-i18n="note.hostK">Host</dt><dd>Pedro</dd></div><div><dt data-i18n="note.whenK">When</dt><dd data-i18n="n8.when">[date]</dd></div><div><dt data-i18n="note.fmtK">Format</dt><dd data-i18n="n8.fmt">[format]</dd></div><div><dt data-i18n="note.whereK">Where</dt><dd data-i18n="n8.where">[neighborhood]</dd></div></dl>
+    <h3 id="nh-pedro" class="note-title" data-i18n="note.nameTbd">[Party name]</h3>
+    <div class="note-body">
+      <figure class="testimony pending">
+        <figcaption class="byline"><span data-i18n="note.by">By</span> Pedro, <span data-i18n="note.host">host</span></figcaption>
+        <p class="placeholder" data-i18n="note.pending">[Field note to come. The host's own account of the party goes here, in their words.]</p>
+      </figure>
+    </div>
+    <ul class="photos p1">
+      <li class="ph wide"><figure><button type="button" class="ph-btn" data-full="Images/photos/pedro-yard-1-2000.jpg"><img src="Images/photos/pedro-yard-1-1200.jpg" srcset="Images/photos/pedro-yard-1-700.jpg 700w, Images/photos/pedro-yard-1-1200.jpg 1200w, Images/photos/pedro-yard-1-2000.jpg 2000w" sizes="(min-width: 900px) 46vw, 100vw" width="2016" height="1512" alt="About fifteen people talk in a terraced backyard under a pepper tree; pizza boxes, chips and watermelon on a blue table. Faces are blurred." data-i18n-alt="ph.pedro-yard-1.alt" loading="lazy" decoding="async"><span class="vh" data-i18n="ui.enlarge">Enlarge photo</span></button><figcaption><span class="fig-n">Fig. 8.1</span> <span data-i18n="ph.pedro-yard-1.cap">In the yard, pizza on the table.</span></figcaption></figure></li>
+    </ul>
+  </article>
+
+  <!-- Field note 09 · Jonathon (no photos yet: every photo received was a close-up selfie) -->
+  <article class="note" id="note-jonathon" aria-labelledby="nh-jonathon" style="--accent:var(--yellow)">
+    <dl class="note-meta"><div><dt data-i18n="note.noK">Field note</dt><dd>Nº 09</dd></div><div><dt data-i18n="note.hostK">Host</dt><dd>Jonathon</dd></div><div><dt data-i18n="note.whenK">When</dt><dd data-i18n="n9.when">[date]</dd></div><div><dt data-i18n="note.fmtK">Format</dt><dd data-i18n="n9.fmt">[format]</dd></div><div><dt data-i18n="note.whereK">Where</dt><dd data-i18n="n9.where">[neighborhood]</dd></div></dl>
+    <h3 id="nh-jonathon" class="note-title" data-i18n="note.nameTbd">[Party name]</h3>
+    <div class="note-body">
+      <figure class="testimony pending">
+        <figcaption class="byline"><span data-i18n="note.by">By</span> Jonathon, <span data-i18n="note.host">host</span></figcaption>
+        <p class="placeholder" data-i18n="note.pending">[Field note to come. The host's own account of the party goes here, in their words.]</p>
+      </figure>
+      <aside class="note-margin">
+        <p class="photo-tbd mono-k" data-i18n="note.photoTbd">[Photo to come]</p>
+      </aside>
+    </div>
+  </article>
+</section>
+
+<!-- ============ SPECIMENS · FOUND AT THE PARTIES ============
+     Objects cut out of the hosts' photos, numbered like a specimen plate.
+     The one bold use of brand yellow on the page. -->
+<section class="specimens" id="found" aria-labelledby="found-h">
+  <header class="spec-head">
+    <h2 id="found-h" class="split" data-i18n="sp.h">Found at the parties</h2>
+    <p data-i18n="sp.p">A specimen collection. Each object was cut from a host's photos.</p>
+  </header>
+  <ol class="spec-grid">
+    <li class="spec s-olla"><img src="Images/cutouts/olla.webp" width="900" height="895" alt="" loading="lazy" decoding="async"><p class="spec-cap"><span class="spec-n">1</span> <span class="spec-l" data-i18n="sp.olla">Clay olla</span><span class="spec-h"><span data-i18n="sp.from">from</span> Yajaira</span></p></li>
+    <li class="spec s-pumpkins"><img src="Images/cutouts/pumpkins.webp" width="900" height="652" alt="" loading="lazy" decoding="async"><p class="spec-cap"><span class="spec-n">2</span> <span class="spec-l" data-i18n="sp.pumpkins">Mini pumpkins</span><span class="spec-h"><span data-i18n="sp.from">from</span> Erin</span></p></li>
+    <li class="spec s-curry"><img src="Images/cutouts/curry.webp" width="736" height="900" alt="" loading="lazy" decoding="async"><p class="spec-cap"><span class="spec-n">3</span> <span class="spec-l" data-i18n="sp.curry">Curry</span><span class="spec-h"><span data-i18n="sp.from">from</span> Zac</span></p></li>
+    <li class="spec s-piloncillo"><img src="Images/cutouts/piloncillo.webp" width="870" height="900" alt="" loading="lazy" decoding="async"><p class="spec-cap"><span class="spec-n">4</span> <span class="spec-l" data-i18n="sp.piloncillo">Piloncillo</span><span class="spec-h"><span data-i18n="sp.from">from</span> Yajaira</span></p></li>
+    <li class="spec s-corgi"><img src="Images/cutouts/corgi.webp" width="824" height="900" alt="" loading="lazy" decoding="async"><p class="spec-cap"><span class="spec-n">5</span> <span class="spec-l" data-i18n="sp.corgi">Triceratops (corgi)</span><span class="spec-h"><span data-i18n="sp.from">from</span> Erin</span></p></li>
+    <li class="spec s-menu"><img src="Images/cutouts/menu.webp" width="476" height="299" alt="" loading="lazy" decoding="async"><p class="spec-cap"><span class="spec-n">6</span> <span class="spec-l" data-i18n="sp.menu">Coffee menu</span><span class="spec-h"><span data-i18n="sp.from">from</span> Marina</span></p></li>
+    <li class="spec s-palette"><img src="Images/cutouts/palette.webp" width="679" height="900" alt="" loading="lazy" decoding="async"><p class="spec-cap"><span class="spec-n">7</span> <span class="spec-l" data-i18n="sp.palette">Paint palette</span><span class="spec-h"><span data-i18n="sp.from">from</span> Atom</span></p></li>
+    <li class="spec s-cake"><img src="Images/cutouts/cake.webp" width="900" height="734" alt="" loading="lazy" decoding="async"><p class="spec-cap"><span class="spec-n">8</span> <span class="spec-l" data-i18n="sp.cake">Cake</span><span class="spec-h"><span data-i18n="sp.from">from</span> Yajaira</span></p></li>
+    <li class="spec s-watermelon"><img src="Images/cutouts/watermelon.webp" width="323" height="289" alt="" loading="lazy" decoding="async"><p class="spec-cap"><span class="spec-n">9</span> <span class="spec-l" data-i18n="sp.watermelon">Watermelon</span><span class="spec-h"><span data-i18n="sp.from">from</span> Lidia</span></p></li>
+  </ol>
+</section>
+
+<!-- ============ 05 · WHAT HOSTS TAUGHT US ============
+     Six "protocols", each a short phrase quoted from a host's field note. -->
+<section class="chapter" id="lessons" aria-labelledby="ch5-h">
+  <header class="ch-head">
+    <p class="ch-num" aria-hidden="true">05</p>
+    <h2 id="ch5-h" class="split" data-i18n="ch5.h">What hosts taught us</h2>
+  </header>
+  <div class="ch-grid">
+    <div class="col-text">
+      <p data-i18n="ch5.p1">Six protocols for the next cohort, in the hosts' own words.</p>
+    </div>
+  </div>
+  <ol class="protocols">
+    <li><h3 data-i18n="ch5.l1">Get over the hump.</h3><blockquote lang="en"><p>“…getting over the hump of ‘we should do that’ to it’s happening.”</p></blockquote><p class="who">— Erin</p></li>
+    <li><h3 data-i18n="ch5.l2">Distribute the load.</h3><blockquote lang="en"><p>“…having a crew to help with set up, break down, food, and facilitation […] super key in distributing the load.”</p></blockquote><p class="who">— Yajaira</p></li>
+    <li><h3 data-i18n="ch5.l3">Pause.</h3><blockquote lang="en"><p>“…give yourself that moment of pause.”</p></blockquote><p class="who">— Yajaira</p></li>
+    <li><h3 data-i18n="ch5.l4">Eat something yourself.</h3><blockquote lang="en"><p>“…i had taken some time to sit and eat (even just a little) and those moments of integration were helpful.”</p></blockquote><p class="who">— Yajaira</p></li>
+    <li><h3 data-i18n="ch5.l5">Make it easy on the hosts.</h3><blockquote lang="en"><p>“They suggested more appetizer like foods to make it easier on us as organizing people, and to add music and some decorations.”</p></blockquote><p class="who">— Lidia</p></li>
+    <li><h3 data-i18n="ch5.l6">Organize without it feeling like organizing.</h3><blockquote lang="en"><p>“…we did it all in a way that didn't feel like it was political organizing, or turn anyone off.”</p></blockquote><p class="who">— Lidia</p></li>
+  </ol>
+</section>
+
+<!-- ============ DIVIDER · PSA ============ -->
+<aside class="propaganda" aria-label="Public service announcement">
+  <div class="diagram small">
+    <p class="dg-1" data-i18n="d3.a">Public service announcement</p>
+    <svg class="arrow" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path d="M38 0h44v34h38L60 70 0 34h38z"/></svg>
+    <p class="dg-2" data-i18n="d3.b">Say hello.</p>
+    <svg class="arrow" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path d="M38 0h44v34h38L60 70 0 34h38z"/></svg>
+    <p class="dg-3" data-i18n="d3.c">One block at a time</p>
+  </div>
+</aside>
+
+<!-- ============ 06 · WHAT'S NEXT ============
+     The [bracketed] goal is a placeholder until Esteban confirms it. -->
+<section class="chapter" id="next" aria-labelledby="ch6-h">
+  <header class="ch-head">
+    <p class="ch-num" aria-hidden="true">06</p>
+    <h2 id="ch6-h" class="split" data-i18n="ch6.h">From Fund to Lab</h2>
+  </header>
+  <div class="ch-grid">
+    <div class="col-text">
+      <p data-i18n="ch6.p1">Cohort 1 closed with a review: hosts told us what worked and what didn't, and their notes are shaping what comes next.</p>
+      <p class="placeholder" data-i18n="ch6.p2">[Next: the Block Party Lab, a citywide season of 100 parties across Los Angeles in 2027, on the road to LA28. Confirm before publishing.]</p>
+    </div>
+    <aside class="col-margin">
+      <div class="diagram tiny">
+        <p class="dg-1" data-i18n="ch6.d1">Opening for</p>
+        <svg class="arrow" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path d="M38 0h44v34h38L60 70 0 34h38z"/></svg>
+        <p class="dg-2" data-i18n="ch6.d2">Hosts · Neighbors · Funders · Press</p>
+        <svg class="arrow" viewBox="0 0 120 70" preserveAspectRatio="none" aria-hidden="true"><path d="M38 0h44v34h38L60 70 0 34h38z"/></svg>
+        <p class="dg-3"><span data-i18n="ch6.d3">For partnerships:</span> <a href="mailto:hello@utopias.world">hello@utopias.world</a></p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ GET INVOLVED ============
+     Thin-ruled call-to-action grid (the mobile bar at the bottom of the screen links here). -->
+<section class="cta" id="get-involved" aria-labelledby="cta-h">
+  <h2 id="cta-h" class="split" data-i18n="cta.h">Your block is waiting for you.</h2>
+  <ul class="cta-grid">
+    <li><h3 data-i18n="cta.hostH">Host</h3><p data-i18n="cta.host">Throw a party for your block. Get on the list for the next cohort.</p><a class="btn" href="mailto:hello@utopias.world?subject=I%20want%20to%20host%20a%20block%20party" data-i18n="cta.hostA">Email us to host</a></li>
+    <li><h3 data-i18n="cta.fundH">Fund</h3><p data-i18n="cta.fund">Help the next cohort happen. Let's talk about funding the Block Party Lab.</p><a class="btn" href="mailto:hello@utopias.world?subject=Funding%20the%20Block%20Party%20Lab" data-i18n="cta.fundA">Start a conversation</a></li>
+    <li><h3 data-i18n="cta.coverH">Cover</h3><p data-i18n="cta.cover">Help tell the story of a more neighborly LA for your audience.</p><a class="btn" href="Block-Party-Fund-one-pager.pdf" download data-i18n="cta.coverA">Download the one-pager (PDF)</a></li>
+    <li><h3 data-i18n="cta.shareH">Share</h3><p data-i18n="cta.share">Pass it on: text a neighbor, share a flyer, tell your block.</p><a class="btn" href="mailto:?subject=Block%20Party%20Fund&amp;body=A%20field%20report%20from%20Utopias" data-i18n="cta.shareA">Send this report</a></li>
+  </ul>
+</section>
+
+<!-- ============ CREDITS ============ -->
+<section class="credits" aria-labelledby="credits-h">
+  <h2 id="credits-h" class="mono-k" data-i18n="cr.h">Credits</h2>
+  <dl>
+    <div><dt data-i18n="cr.notesK">Field notes</dt><dd data-i18n="cr.notes">The hosts of Cohort 1: Atom, Beatrice, Erin, Jonathon, Lidia, Marina, Pedro, Yajaira and Zac.</dd></div>
+    <div><dt data-i18n="cr.photosK">Photographs</dt><dd data-i18n="cr.photos">The hosts and their neighbors. Faces are covered or blurred for privacy.</dd></div>
+    <div><dt data-i18n="cr.programK">Program</dt><dd data-i18n="cr.program">Utopias. Director: Esteban Arellano.</dd></div>
+    <div><dt data-i18n="cr.partnerK">In partnership with</dt><dd>With Neighbors</dd></div>
+    <div><dt data-i18n="cr.designK">Design &amp; build</dt><dd>Utopias Studio</dd></div>
+  </dl>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <img class="foot-figures" src="Images/brand/utopias-figures.png" width="400" height="400" alt="" loading="lazy">
+  <p class="foot-statement" data-i18n="ft.statement">The Block Party Fund is a project of Utopias — a public feelings studio building the tools and protocols for a more connected future.</p>
+  <ul class="foot-links">
+    <li><a href="https://utopias.world">utopias.world</a></li>
+    <li><a href="mailto:hello@utopias.world">hello@utopias.world</a></li>
+    <li><a href="#" data-todo="instagram">Instagram</a></li>
+    <li><a href="#" data-todo="newsletter" data-i18n="ft.news">Newsletter</a></li>
+  </ul>
+  <div class="foot-controls">
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" class="lang-btn" data-lang="en" lang="en" aria-pressed="true">English</button>
+      <button type="button" class="lang-btn" data-lang="es" lang="es" aria-pressed="false">Español</button>
+    </div>
+    <button type="button" class="motion-switch" role="switch" aria-checked="false"><span class="sw" aria-hidden="true"></span><span data-i18n="ui.reduceMotion">Reduce motion</span></button>
+  </div>
+  <p class="mono-k foot-copy">© 2026 Utopias · <a href="#top" data-i18n="ui.top">Back to top</a></p>
+</footer>
+
+<!-- Phone-only bottom bar (thin ruled, like the mobile reference) -->
+<nav class="mobile-cta" aria-label="Get involved">
+  <a href="#get-involved" data-i18n="cta.hostH">Host</a>
+  <a href="#get-involved" data-i18n="cta.fundH">Fund</a>
+  <a href="#get-involved" data-i18n="cta.coverH">Cover</a>
+</nav>
+
+<!-- Photo window: opened by any photo button; arrows step through the photos of that field note -->
+<dialog class="lightbox" id="lightbox" aria-labelledby="lb-cap">
+  <div class="lb-inner">
+    <img class="lb-img" src="data:," alt="">
+    <p class="lb-cap" id="lb-cap"></p>
+    <div class="lb-btns">
+      <button type="button" class="lb-prev"><span aria-hidden="true">←</span> <span data-i18n="ui.prev">Previous</span></button>
+      <button type="button" class="lb-next"><span data-i18n="ui.next">Next</span> <span aria-hidden="true">→</span></button>
+      <button type="button" class="lb-close" data-i18n="ui.close">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<!-- DRAFT ONLY: review notes. Remove before launch (see README). -->
+<button type="button" class="review-pill" aria-haspopup="dialog" aria-controls="review">Draft 1 · Review notes</button>
+<dialog class="review" id="review" aria-labelledby="review-h" lang="en">
+  <h2 id="review-h">Draft 1 · Review notes</h2>
+  <h3>What's here</h3>
+  <ul>
+    <li>Editorial long-scroll case study: masthead, hero, numbers, six chapters, nine field notes, specimen plate, get-involved and credits.</li>
+    <li>Hosts credited as authors. Erin, Lidia and Yajaira's words are in, exactly as written. Six field notes are placeholders.</li>
+    <li>Faces covered with party-favor stickers or blurred, baked into the image files. Addresses, a phone number, QR codes and license plates are covered.</li>
+    <li>English with a Spanish toggle (top right and footer). In Spanish, field notes show a labeled translation under the original.</li>
+    <li>Reduce motion switch. Motion is off automatically for visitors who ask their device for less.</li>
+  </ul>
+  <h3>Open questions</h3>
+  <ul>
+    <li>How should each host be credited (first name, full name, neighborhood)? Have all nine agreed to be published?</li>
+    <li>9 hosts (one per Drive folder) or 10 (the one-pager)? Total neighbors who came?</li>
+    <li>Dates, formats and party names for Marina, Pedro and Jonathon. Jonathon's photos are all close-up selfies, so none are used.</li>
+    <li>The 2027 goal in chapter 06 is a placeholder.</li>
+    <li>Which cover image goes with which Instagram video? Instagram and newsletter links in the footer are placeholders.</li>
+    <li>Typos in host notes kept as written: “Utopia World”, “Comida y convivió”, “are other activities”. Edit with the host's OK?</li>
+    <li>Yajaira's line asking for faces to be blurred is left out (it reads as a note to you).</li>
+    <li>Spanish translation needs a translator's review.</li>
+  </ul>
+  <button type="button" class="review-close">Close</button>
+</dialog>
+
+<div class="vh" aria-live="polite" id="live"></div>
+<script src="translations.js?v=1"></script>
+<script src="main.js?v=1"></script>
+</body>
+</html>
